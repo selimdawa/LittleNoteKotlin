@@ -1,6 +1,6 @@
 [versions]
 agp = "9.5.3"
-"2.5.0"
+kotlin = "2.5.0"
 firebaseBom = "35.2.0"
 coreKtx = "1.19.1"
 appcompat = "1.8.0"
