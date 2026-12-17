@@ -1,9 +1,9 @@
-﻿<h1 align="center">Little Note - Kotlin</h1>
+<h1 align="center">Little Note - Kotlin</h1>
 
 <p align="center">
  <a><img alt="Min SDK" src="https://img.shields.io/badge/Min SDK-24-020290?logo=android&logoColor=white"/></a>
  <a><img alt="Target SDK" src="https://img.shields.io/badge/Target SDK-37-0EB265?logo=android&logoColor=0EB265"/></a>
- <a href="https://kotlinlang.org"><img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.4.20-blue?logo=kotlin&logoColor=white"/></a>
+ <a href="https://kotlinlang.org"><img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-2.5.0-blue?logo=kotlin&logoColor=white"/></a>
  <a href="https://opensource.org/licenses/MIT"><img alt="License" src="https://img.shields.io/badge/License-MIT-CC9900?logo=MIT&logoColor=white"/></a>
 </p>
 
@@ -13,7 +13,7 @@
 
 ---
 
-## 📱 Screenshots
+## ?? Screenshots
 
 ### Day Mode
 Splash | Save Note | Login 
@@ -43,7 +43,7 @@ Add/Edit Note | Details | Login Note
 
 ---
 
-### ✨ Core Functionalities
+### ? Core Functionalities
 *   **Robust Authentication Flow**: Secure identity management via **Firebase Authentication**.
 *   **Dynamic Note Orchestration**: Full CRUD operations for managing personal records through a refined interface.
 *   **Granular Privacy Controls**: Secure sensitive content using specialized **Private Note** lockers.
@@ -55,7 +55,7 @@ Add/Edit Note | Details | Login Note
 
 ---
 
-## 🛠️ Built With
+## ??? Built With
 *   **Language:** [Kotlin](https://kotlinlang.org/)
 *   **UI Framework:** Material Design 3, ViewBinding
 *   **Database:** [Room](https://developer.android.com/training/data-storage/room)
@@ -68,32 +68,32 @@ Add/Edit Note | Details | Login Note
 
 ---
 
-### 🏗️ Technical Architecture
+### ??? Technical Architecture
 The application is engineered using **MVVM (Model-View-ViewModel)** architectural patterns, strictly adhering to **Clean Architecture** principles to promote modularity and ease of maintenance.
 
 ```text
 app/src/main/java/com/flatcode/littlenote/
-├── di/                 # Dependency Injection (Hilt modules)
-├── ui/                 # Presentation Layer
-│   ├── auth/           # Authentication (Login, Register, Forget Password)
-│   ├── home/           # Dashboard and Navigation
-│   ├── note/           # Note Operations (Add, Edit, View, Details)
-│   ├── splash/         # App Entry Point
-│   └── adapter/        # RecyclerView Adapters
-├── viewmodel/          # Logic Layer (State Management & UI Logic)
-├── data/               # Data Layer (Local & Remote)
-│   ├── dao/            # Room Database DAOs
-│   ├── model/          # Data Entities & Models
-│   ├── repository/     # Repository Pattern Implementation
-│   ├── database/       # Room Database Configuration
-│   └── sync/           # Firebase Sync Logic
-├── functions/          # Specialized Workflows (AppFunctions)
-└── utils/              # Extensions, Constants & Utility Classes
++-- di/                 # Dependency Injection (Hilt modules)
++-- ui/                 # Presentation Layer
+�   +-- auth/           # Authentication (Login, Register, Forget Password)
+�   +-- home/           # Dashboard and Navigation
+�   +-- note/           # Note Operations (Add, Edit, View, Details)
+�   +-- splash/         # App Entry Point
+�   +-- adapter/        # RecyclerView Adapters
++-- viewmodel/          # Logic Layer (State Management & UI Logic)
++-- data/               # Data Layer (Local & Remote)
+�   +-- dao/            # Room Database DAOs
+�   +-- model/          # Data Entities & Models
+�   +-- repository/     # Repository Pattern Implementation
+�   +-- database/       # Room Database Configuration
+�   +-- sync/           # Firebase Sync Logic
++-- functions/          # Specialized Workflows (AppFunctions)
++-- utils/              # Extensions, Constants & Utility Classes
 ```
 
 ---
 
-## 🚀 Getting Started
+## ?? Getting Started
 
 ### Prerequisites
 *   Android Studio Ladybug or newer.
@@ -112,7 +112,7 @@ app/src/main/java/com/flatcode/littlenote/
 
 ---
 
-### 🛠️ Technology Stack
+### ??? Technology Stack
 *   **Language**: Kotlin (Modern, expressive, and safe development).
 *   **Dependency Injection**: **Dagger Hilt** (Simplified, standard DI for Android).
 *   **Cloud Infrastructure**: **Firebase** (Scalable authentication and real-time NoSQL storage).
@@ -126,7 +126,7 @@ app/src/main/java/com/flatcode/littlenote/
 
 ---
 
-## 🔗 Links & Resources
+## ?? Links & Resources
 *   **Compose Version:** [Little Note Compose](https://github.com/selimdawa/LittleNoteCompose/)
 *   **Legacy Versions:**
     *   [Kotlin Old Code Version](https://github.com/selimdawa/LittleNoteKotlinOld/)
@@ -135,5 +135,5 @@ app/src/main/java/com/flatcode/littlenote/
 
 ---
 
-## 📜 License
+## ?? License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
